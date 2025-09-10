@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORM INPUT MASTER & STOCK HARGA BARANG</title>
+    <link rel="stylesheet" href="projectProgs.css" />
+  </head>
+  <body>
+    <h1>FORM INPUT MASTER & STOCK HARGA BARANG</h1>
+    <div class="container">
+      <form id="productForm">
+        <label for="kodeProduk">Kode Produk</label>
+        <input type="text" readonly id="kodeProduk" placeholder="MD-001" />
+
+        <label for="nameProduk">Nama Barang</label>
+        <input type="text" id="nameProduk" placeholder="Masukkan Barang" required />
+
+        <label for="hargaProduk">Harga Produk</label>
+        <input type="number" id="hargaProduk" placeholder="Masukkan Harga" required />
+
+        <label for="satuan">Satuan</label>
+        <select id="satuan">
+          <option value="Plastic">Plastic</option>
+          <option value="Gelas">Gelas</option>
+          <option value="Gelas">Botol</option>
+        </select>
+
+        <label for="kategori">Kategori</label>
+        <select id="kategori">
+          <option value="Minuman Dingin">Minuman Dingin</option>
+          <option value="Minuman Hangat">Minuman Hangat</option>
+          <option value="Minuman Hangat">Minuman Buah</option>
+          <option value="Minuman Hangat">Minuman Soda</option>
+        </select>
+
+        <label for="urlGambar">URL Gambar</label>
+        <input type="text" id="urlGambar" placeholder="Masukkan URL Gambar" required />
+
+        <label for="quantity">Stock:</label>
+        <input type="number" id="quantity" min="1" max="100" step="1" value="10" />
+
+        <button type="button" onclick="saveProduct()">Simpan</button>
+      </form>
+
+      <h1 align="center">Data Produk</h1>
+      <section>
+        <table id="productTable" border="1" cellpadding="14">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Kode Produk</th>
+              <th>Nama Produk</th>
+              <th>Harga Produk</th>
+              <th>Satuan</th>
+              <th>Kategori Produk</th>
+              <th>Stock Produk</th>
+              <th>Gambar Produk</th>
+              <th>Modify</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table> 
+      </section>
+    </div>
+    <script src="Porgdas.js"></script>
+  </body>
+</html>

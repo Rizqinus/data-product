@@ -1,0 +1,66 @@
+h1 {
+  color: black;
+  text-align: center;
+}
+body {
+  background-color: #543310;
+}
+
+div.container {
+  border-radius: 12px;
+  background-color: white;
+  border: 1px solid;
+  padding: 20px;
+  margin: auto;
+}
+
+label {
+  font-family: sans-serif;
+}
+input {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  box-sizing: border-box;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+select {
+  background-color: gainsboro;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  box-sizing: border-box;
+  border: 1px solid black;
+  border-radius: 5px;
+  width: 100%;
+}
+h2{
+  color: white;
+}
+
+button {
+  color: black;
+  padding: 10px 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 12px;
+  background-color: #74512D;
+}
+
+button:hover {
+  background-color: #AF8F6F;
+}
+
+table {
+  background-color: white;
+  font-family: sans-serif;
+  width: 100%;
+  border-collapse: collapse;
+}
+.angka {
+  background-color: red;
+}
